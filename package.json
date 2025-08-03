@@ -1,0 +1,27 @@
+{
+  "name": "peekon",
+  "version": "1.0.0",
+  "description": "Peekon - Performance monitoring tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx ts-node interactive-monitor.ts",
+    "monitor": "npx ts-node interactive-monitor.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "playwright": "^1.54.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.1",
+    "playwright-core": "^1.54.1",
+    "undici-types": "^7.8.0"
+  }
+}

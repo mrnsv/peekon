@@ -1,0 +1,14 @@
+[
+  "https://www.example.com/",
+  "https://shop.example.com/",
+  "https://admin.example.com/login",
+  "https://api.example.com/health",
+  "https://staging.example.com/",
+  "https://blog.example.com/",
+  "https://support.example.com/portal",
+  "https://dashboard.example.com/",
+  "https://www.partner-site.com/",
+  "https://mobile.example.com/",
+  "https://checkout.example.com/cart",
+  "https://www.another-domain.org/"
+] 
